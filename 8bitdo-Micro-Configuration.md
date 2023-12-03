@@ -1,1 +1,1 @@
-# 8bitdo Micro gamepad
+8bitdo Micro gamepad
